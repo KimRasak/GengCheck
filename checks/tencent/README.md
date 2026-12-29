@@ -12,7 +12,7 @@
 | EMNLP 2026 | [From Poetry Parties to Poetry Critics](https://aclanthology.org/2026.emnlp-main.1534.pdf#page=8) | Tencent Hunyuan Multimodal Department | [**已复现**：无输出仍得满分、准确率口径及默认输入问题](poet/README.md)。另待核：表 5 平均名次和 77.58，若每轮均为 12 个完整名次，应为 78。见下。 |
 | ACL 2026 | [Baton Voice](https://aclanthology.org/2026.acl-long.2165.pdf) | Tencent Hunyuan Multimodel Department | 表 1，情感准确率 57.6% − 48.6% = 9.0 个百分点，与正文一致。 |
 | ACL 2026 | [Beyond Ranking (ATOM)](https://aclanthology.org/2026.acl-long.932.pdf) | Tencent Hunyuan | 表 2，Gemini 去掉原子分解后下降 64.31 − 58.14 = 6.17，报 6.2。 |
-| ACL 2026 | [RubricBench](https://aclanthology.org/2026.acl-long.1439.pdf) | Tencent Hunyuan | 表 2、3，OpenRubric + DeepSeek 的差值 84.9 − 57.8 = 27.1 个百分点。 |
+| ACL 2026 | [RubricBench](https://aclanthology.org/2026.acl-long.1439.pdf) | Tencent Hunyuan | [后续字段复核](../../cases/2026/acl/acl-long.1439/README.md)。表 2、3，OpenRubric + DeepSeek 的差值 84.9 − 57.8 = 27.1 个百分点。 |
 | CVPR 2026 | [LATTICE（补充材料）](https://www.openaccess.thecvf.com/content/CVPR2026/supplemental/Lai_LATTICE_Democratize_High-Fidelity_CVPR_2026_supplemental.pdf) | Tencent Hunyuan | 仅核补充材料 §D.1 表 1，作者方法 F1 98.46 低于 98.53，与未超过最优重建结果的描述一致。 |
 | Findings ACL 2026 | [Sentient Agent as a Judge](https://aclanthology.org/2026.findings-acl.1905.pdf#page=6) | Hunyuan AI Digital Human, Tencent | **待核**：摘要人评一致率 85.3%，§3.1 表 1 模型与人平均一致率 82.65%、与多数意见一致率 95.00%。未定位到 85.3% 的汇总公式。 |
 | Findings ACL 2026 | [SSR-Zero](https://aclanthology.org/2026.findings-acl.300.pdf) | Tencent Hunyuan | 表 1，SSR-X-Zero-7B 两组六项均值 87.9967、87.1917，报 88.00、87.19。 |
@@ -24,7 +24,7 @@
 | 会议 | 原文 | 作者单位（节选） | 核查记录 |
 | --- | --- | --- | --- |
 | ACL 2025 | [ScaleQuest](https://aclanthology.org/2025.acl-long.658.pdf#page=5) | Tencent | **差异**：表 1，DeepSeekMath-7B-RL 报 49.3，四项均值 50.25。见下。 |
-| ACL 2025 | [Can’t See the Forest for the Trees](https://aclanthology.org/2025.acl-long.832.pdf#page=6) | Tencent | **待核**：引言称 GPT-4V 对 Over-Safety 样本误判率 59.9%，表 3 准确率 41.1%。若同一批样本按对错二分，误判率应为 58.9%；需确认分母。 |
+| ACL 2025 | [Can’t See the Forest for the Trees](https://aclanthology.org/2025.acl-long.832.pdf#page=6) | Tencent | [后续评分器复核](../../cases/2025/acl/acl-long.832/README.md)。**待核**：引言称 GPT-4V 对 Over-Safety 样本误判率 59.9%，表 3 准确率 41.1%。若同一批样本按对错二分，误判率应为 58.9%；需确认分母。 |
 | ACL 2025 | [Don’t Get Lost in the Trees](https://aclanthology.org/2025.acl-long.1167.pdf) | Tencent AI Lab | 表 1，GSM8K 上 BFS 合并状态前后 token 数之比为 2.47 / 0.88 ≈ 2.81，接近正文所说的 3 倍。 |
 | ACL 2025 | [Beyond Prompt Engineering](https://aclanthology.org/2025.acl-long.1139.pdf) | Tencent | 表 1，Gemma-2-9b-pt Vanilla 前两项均值 (62.30 + 57.63) / 2 = 59.965，报 59.97。 |
 | ACL 2025 | [Refuse Whenever You Feel Unsafe](https://aclanthology.org/2025.acl-long.158.pdf) | Tencent | 表 6，Mistral-7B-LoRA 的 Vanilla 和 Ours 五项均值为 75.8、13.7。 |

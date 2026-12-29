@@ -8,6 +8,30 @@
 
 <!-- generated -->
 
+### ACL 2026
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [RubricBench: Aligning Model-Generated Rubrics with Human Standards](2026/acl/acl-long.1439/README.md) | 表 2、4、附录 B.2 | field-duplication, accuracy | 待澄清 | 2026-12-30 |
+
+### EMNLP 2026
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [ArtifactsBench: Bridging the Visual-Interactive Gap in LLM Code Generation Evaluation](2026/emnlp/emnlp-main.2229/README.md) | 表 3、10 | weighted-mean | 待澄清 | 2026-12-30 |
+
+### Findings-ACL 2026
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [VCB Bench: An Evaluation Benchmark for Audio-Grounded Large Language Model Conversational Agents](2026/findings-acl/findings-acl.1659/README.md) | 表 1、19、20 | count-range | 待澄清 | 2026-12-30 |
+
+### ACL 2025
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [Can’t See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs](2025/acl/acl-long.832/README.md) | §3.4、表 3、5 | answer-parsing, count-range | 待澄清 | 2026-12-30 |
+
 ### ICML 2025
 
 | 论文 | 位置 | 核查项 | 状态 | 更新 |
