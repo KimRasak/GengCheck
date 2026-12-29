@@ -2,7 +2,7 @@
 
 开源论文核查工具：复算表格均值、检查指标一致性、比对 PDF 实验曲线。非官方项目。
 
-[论文复核记录](cases/README.md) · [数据索引](cases/index.csv) · [使用指南](USAGE.md) · [提交与更正](cases/TEMPLATE.md)
+[论文复核记录](cases/README.md) · [数据索引](cases/index.csv) · [使用指南](USAGE.md) · [自研核查 Skill](.agents/skills/gengcheck/SKILL.md) · [提交与更正](cases/TEMPLATE.md)
 
 ## 腾讯署名论文抽查
 
@@ -16,7 +16,7 @@
 | [POET](checks/tencent/poet/README.md) | **严重风险** | 脚本缺陷已复现 | 模拟调用失败 10 次仍得满分；默认评测包含全部 7,560 个公开训练组。论文实验是否受影响尚不明确。 |
 | [长文本翻译](checks/README.md) | 中等 | 文表对照并复算 | 正文将 GPT-3.5（30.48）与腾讯翻译（30.29）的均分写反。两者领先方向反转。 |
 | [CogDual](checks/tencent/2025.emnlp-main.1389.csv) | 轻微 | 均值已复算 | 表 6 的 CogDual-RL 报 41.94，四项等权均值为 41.69。组内排名不变。 |
-| [ScaleQuest](checks/tencent/2025.acl-long.658.csv) | 轻微 | 均值已复算 | 表 1 的 教师模型 DeepSeekMath-7B-RL 报 49.3，四项等权均值为 50.25。 |
+| [ScaleQuest](checks/tencent/2025.acl-long.658.csv) | 轻微 | 均值已复算 | 表 1 的教师模型 DeepSeekMath-7B-RL 报 49.3，四项等权均值为 50.25。 |
 | [MMSafeAware](https://aclanthology.org/2025.acl-long.832.pdf#page=6) | 待定 | 分母待核实 | 准确率与误判率合计 101%。 |
 | [SAGE](https://aclanthology.org/2026.findings-acl.1905.pdf#page=6) | 待定 | 口径待核实 | 摘要一致率为 85.3%，表 1 列出 82.65% 和 95%。 |
 
@@ -28,6 +28,16 @@
 python3 gengcheck.py means examples/means.csv
 python3 gengcheck.py metrics examples/metrics.csv
 ```
+
+## 伙伴仓库
+
+| 仓库 | 适合核查 | 方法入口 |
+| --- | --- | --- |
+| [1anj/academic-integrity-skill](https://github.com/1anj/academic-integrity-skill) | 投稿前自查、发表后质疑与更正 | [SKILL.md](https://github.com/1anj/academic-integrity-skill/blob/main/SKILL.md) |
+| [NeoSpecies/AcademicIntegrityHunter](https://github.com/NeoSpecies/AcademicIntegrityHunter) | 尾数分布、小数精度、重复数值 | [SKILL.md](https://github.com/NeoSpecies/AcademicIntegrityHunter/blob/main/SKILL.md) |
+| [Rimagination/chuan-check](https://github.com/Rimagination/chuan-check) | 图表溯源、内容复用、勘误与撤稿记录 | [SKILL.md](https://github.com/Rimagination/chuan-check/blob/main/SKILL.md) |
+
+以上为独立项目，供方法参考，不代表正式合作或已集成。
 
 ## 下一批 TODO
 

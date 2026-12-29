@@ -1,0 +1,4 @@
+interface:
+  display_name: "GengCheck 论文核查"
+  short_description: "复算论文图表和实验指标，检查评测代码、数据划分与证据边界"
+  default_prompt: "使用 $gengcheck 核查指定论文，列出可复算的差异、影响范围和待核实事项。"
