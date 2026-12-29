@@ -1,7 +1,39 @@
-# curve-audit-lab
-Reproducible numerical checks for published research figures, with synthetic controls
+# GengCheck｜耿同学查论文
 
-## Scope
+**论文说提升了，数字对得上吗？**
+
+GengCheck 是一个开源论文核查工具箱。灵感来自「耿同学」的学术打假思路，独立开发，非本人或团队官方项目。我们公开复算方法，不用异常分数给作者定性。
+
+*Reproducible checks for research tables, metric consistency and experimental figures.*
+
+| 要核查的问题 | 现在能做什么 | 输入 |
+| --- | --- | --- |
+| 表格里的平均分算对了吗？ | 按等权均值复算，列出超过容差的行 | [分项与报告值](examples/means.csv) |
+| 两个指标能同时成立吗？ | 检查当前占比是否超过历史累计占比、累计占比是否下降 | [按时间排列的比例](examples/metrics.csv) |
+| 不同实验的曲线是否共享波动？ | 提取 PDF 矢量路径，匹配二阶差分、拟合缩放和平移，并初筛常见随机序列 | PDF |
+
+## 先试两份合成数据
+
+表格和指标模块只需 Python 3.10+ 标准库。先按示例整理 CSV，工具不会自动猜测论文中的列含义。
+
+```sh
+python3 gengcheck.py means examples/means.csv
+python3 gengcheck.py metrics examples/metrics.csv
+```
+
+第一条命令会指出第二行报告的 `81.77` 与复算均值 `80.7667…` 不一致。第二条会指出第 2 轮当前占比超过累计占比、第 3 轮累计占比下降。结果以 JSON 输出，可用 `--tol` 设置绝对容差。
+
+- **均值**：默认容差 `0.01`，适用于分项和平均分都保留两位小数的常见情况。加权平均、不同样本量或只汇总部分列时，先确认口径。
+- **指标**：每个 CSV 只放一组按时间排序的实验。比例范围 `[0,1]`，默认容差 `0.001`。要求总体固定、时点对齐、累计包含当前；滚动窗口不适用。
+- **复核**：先回看图注、单位、原始数据和勘误。命中只说明需要解释，不是学术不端结论。请勿在公开 Issue 中上传未公开论文或未经核实的指控。
+
+## 后续方向（尚未实现）
+
+- 跨论文核对基线分数，标明数据集版本与评测协议差异。
+- 复算正文中的提升幅度，检查是否改变方法排名。
+- 检查引用来源是否支持文中的具体陈述。
+
+## 实验曲线检测 · PDF curve screening
 
 An exploratory screen for shared shapes in research figures, not a test for fabrication. Work in a separate, private data directory. Use trusted or sandboxed inputs. Review the proceedings host's terms before batch access. No papers, named leads or per-paper results are included here.
 
