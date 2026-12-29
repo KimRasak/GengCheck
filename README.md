@@ -12,6 +12,10 @@ GengCheck 是一个开源论文核查工具箱。灵感来自「耿同学」的�
 | 两个指标能同时成立吗？ | 检查当前占比是否超过历史累计占比、累计占比是否下降 | [按时间排列的比例](examples/metrics.csv) |
 | 不同实验的曲线是否共享波动？ | 提取 PDF 矢量路径，匹配二阶差分、拟合缩放和平移，并初筛常见随机序列 | PDF |
 
+## [论文复核记录 →](cases/README.md)
+
+按年份和会议浏览可复算的图表问题，或在 [CSV 索引](cases/index.csv) 中按核查项和状态检索。记录包含适用前提、复算方法和更正历史，不是学术不端认定。
+
 ## 先试两份合成数据
 
 表格和指标模块只需 Python 3.10+ 标准库。先按示例整理 CSV，工具不会自动猜测论文中的列含义。
@@ -35,7 +39,7 @@ python3 gengcheck.py metrics examples/metrics.csv
 
 ## 实验曲线检测 · PDF curve screening
 
-An exploratory screen for shared shapes in research figures, not a test for fabrication. Work in a separate, private data directory. Use trusted or sandboxed inputs. Review the proceedings host's terms before batch access. No papers, named leads or per-paper results are included here.
+An exploratory screen for shared shapes in research figures, not a test for fabrication. Work in a separate, private data directory. Use trusted or sandboxed inputs. Review the proceedings host's terms before batch access. Selected reproducible observations are documented separately in the [case registry](cases/README.md); raw screening hits are not published.
 
 ```sh
 python3 -m venv .venv

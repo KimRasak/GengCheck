@@ -1,0 +1,2 @@
+id,year,venue,paper,title,location,checks,status,updated,source,record
+GC-2025-ICML-wu25aq,2025,ICML,wu25aq,Cowpox: Towards the Immunity of VLM-based Multi-Agent Systems,Figure 6,metric-consistency;curve-scaling,待澄清,2026-12-29,https://proceedings.mlr.press/v267/wu25aq.html,2025/icml/wu25aq/README.md
