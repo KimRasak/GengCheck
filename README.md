@@ -8,15 +8,17 @@
 
 抽查 26 篇，其中 11 篇署名混元。下表列出有发现或待澄清的 7 篇，点击论文名查看证据。
 
-| 论文 | 核查状态 | 主要发现 |
-| --- | --- | --- |
-| [POET](checks/tencent/poet/README.md) | 脚本已复现 | 模拟调用失败 10 次仍得满分；默认评测包含全部 7,560 个公开训练组。论文实验是否受影响尚不明确。 |
-| [Stream3D-VLM](checks/tencent/stream3d.md) | 作者已确认 | 4B 模型训练混入 Forward 测试数据，作者宣布决定撤稿。 |
-| [长文本翻译](checks/README.md) | 已复算 | 正文将 GPT-3.5（30.48）与腾讯翻译（30.29）的均分写反。 |
-| [CogDual](checks/tencent/2025.emnlp-main.1389.csv) | 已复算 | 表 6 的 CogDual-RL 报 41.94，四项等权均值为 41.69。 |
-| [ScaleQuest](checks/tencent/2025.acl-long.658.csv) | 已复算 | 表 1 的 DeepSeekMath-7B-RL 报 49.3，四项等权均值为 50.25。 |
-| [MMSafeAware](https://aclanthology.org/2025.acl-long.832.pdf#page=6) | 待澄清 | 准确率与误判率合计 101%，需确认分母是否相同。 |
-| [SAGE](https://aclanthology.org/2026.findings-acl.1905.pdf#page=6) | 待澄清 | 摘要一致率为 85.3%，表 1 列出 82.65% 和 95%，需确认汇总方式。 |
+**严重性**看对评测或结论的影响；**证据状态**说明已核实到哪一步。两者都不判断作者意图。
+
+| 论文 | 严重性 | 证据状态 | 主要发现 |
+| --- | --- | --- | --- |
+| [Stream3D-VLM](checks/tencent/stream3d.md) | **严重** | 作者确认泄漏 | 发布的 4B 模型训练混入 Forward 测试数据，该子集不再独立。作者宣布决定撤稿。 |
+| [POET](checks/tencent/poet/README.md) | **严重风险** | 脚本缺陷已复现 | 模拟调用失败 10 次仍得满分；默认评测包含全部 7,560 个公开训练组。论文实验是否受影响尚不明确。 |
+| [长文本翻译](checks/README.md) | 中等 | 文表对照并复算 | 正文将 GPT-3.5（30.48）与腾讯翻译（30.29）的均分写反。两者领先方向反转。 |
+| [CogDual](checks/tencent/2025.emnlp-main.1389.csv) | 轻微 | 均值已复算 | 表 6 的 CogDual-RL 报 41.94，四项等权均值为 41.69。组内排名不变。 |
+| [ScaleQuest](checks/tencent/2025.acl-long.658.csv) | 轻微 | 均值已复算 | 表 1 的 教师模型 DeepSeekMath-7B-RL 报 49.3，四项等权均值为 50.25。 |
+| [MMSafeAware](https://aclanthology.org/2025.acl-long.832.pdf#page=6) | 待定 | 分母待核实 | 准确率与误判率合计 101%。 |
+| [SAGE](https://aclanthology.org/2026.findings-acl.1905.pdf#page=6) | 待定 | 口径待核实 | 摘要一致率为 85.3%，表 1 列出 82.65% 和 95%。 |
 
 [首批记录](checks/README.md) · [第二批记录](checks/tencent/README.md) · [待查论文](checks/tencent/pending.md)
 
