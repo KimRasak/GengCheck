@@ -21,33 +21,33 @@ def signature(y):
 def load():
     groups = collections.defaultdict(list)
     for f in sorted(pathlib.Path(".").glob("*.json")):
-        for i, r in enumerate(json.loads(f.read_text())):
-            x, y = np.asarray(r["xy"]).T
+        for i, right in enumerate(json.loads(f.read_text())):
+            x, y = np.asarray(right["xy"]).T
             s = signature(y)
             if s is not None:
-                groups[len(y)].append((f.stem, i, r["page"], s, y, x))
+                groups[len(y)].append((f.stem, i, right["page"], s, y, x))
     return groups
 
 
 def pairs(rows):
-    a = np.stack([r[3] for r in rows])
+    a = np.stack([right[3] for right in rows])
     for start in range(0, len(rows), 512):
         sims = np.einsum("ik,jk->ij", a[start : start + 512], a)
         assert np.isfinite(sims).all() and abs(sims).max() < 1.00001
         for u, v in zip(*np.where(abs(sims) > 0.995)):
             if start + u <= v:
                 continue
-            l, r = rows[start + u], rows[v]
+            left, right = rows[start + u], rows[v]
             if (
-                l[0] == r[0]
-                and l[2] == r[2]
-                and abs(l[5][0] - r[5][0]) < 1
-                and np.max(abs(l[4] - r[4])) < 0.01
+                left[0] == right[0]
+                and left[2] == right[2]
+                and abs(left[5][0] - right[5][0]) < 1
+                and np.max(abs(left[4] - right[4])) < 0.01
             ):
                 continue
-            slope, offset = np.polyfit(l[4], r[4], 1)
-            err = np.max(abs(slope * l[4] + offset - r[4]))
-            yield (*l[:3], *r[:3], len(l[4]), sims[u, v], slope, err)
+            slope, offset = np.polyfit(left[4], right[4], 1)
+            err = np.max(abs(slope * left[4] + offset - right[4]))
+            yield (*left[:3], *right[:3], len(left[4]), sims[u, v], slope, err)
 
 
 def noise(rows):
@@ -86,7 +86,7 @@ def noise(rows):
     bank = np.vstack(bank).astype("f")
     for i in range(0, len(rows), 256):
         block = rows[i : i + 256]
-        d = np.diff(np.stack([r[4][:40] for r in block]), 2)
+        d = np.diff(np.stack([right[4][:40] for right in block]), 2)
         score = abs(
             np.einsum(
                 "ik,jk->ij",
@@ -108,5 +108,7 @@ if __name__ == "__main__":
             for row in pairs(group):
                 print(*row, sep="\t", file=f)
     with open("noise.tsv", "w") as f:
-        for row in noise([r for n, group in g.items() if n >= 40 for r in group]):
+        for row in noise(
+            [right for n, group in g.items() if n >= 40 for right in group]
+        ):
             print(*row, sep="\t", file=f)

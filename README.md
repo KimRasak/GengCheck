@@ -27,4 +27,4 @@ Alternatively skip collection and put local PDFs in an empty data directory. Req
 
 ## Pilot (ICML 2025)
 
-On a 500-PDF title-filtered sample, 24,676 paths passed extraction; 22,282 survived the roughness filter, spanning 222 papers. 16,042 paths were long enough for the noise screen. No reference-bank hits. This is not evidence that the figures are correct, nor a prevalence estimate. Synthetic tests cover only basic invariants, not benchmark accuracy.
+On a 500-PDF title-filtered sample, 24,745 paths from 229 papers passed extraction; 22,282 survived the roughness filter, spanning 222 papers. 16,042 paths were long enough for the noise screen. No reference-bank hits. This is not evidence that the figures are correct, nor a prevalence estimate. Synthetic tests cover only basic invariants, not benchmark accuracy.
