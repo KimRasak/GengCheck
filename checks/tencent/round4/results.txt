@@ -1,0 +1,13 @@
+Gallery (filename, caption) keys: 9085 (Git blob, caption) keys: 8898
+SnapBench collisions: 13 queries: 10 images: 23
+Llama-3.3-70B 500 0.574 0.6572
+Llama-3.1-70B 500 0.582 0.663
+Llama-3.1-8B 500 0.38 0.498
+Qwen2.5-72B 500 0.668 0.7332
+Qwen2.5-7B 500 0.226 0.3753
+Qwen3-8B 440 0.4977 0.5952
+Qwen3-14B 500 0.482 0.5805
+results/baselines_pred/rag_kg_meip_pred.jsonl rows 634 IDs 500 matched 400 hits 338 Hit@1 0.845 MRR 0.906843
+results/baselines_pred/sbert_meip_pred.jsonl rows 500 IDs 500 matched 400 hits 312 Hit@1 0.78 MRR 0.858641
+results/meip_gpt-5.2_shot0.json 500 0.7459
+results/meip_gpt-5.2_shot0_v3fixed.json 1409 0.6189

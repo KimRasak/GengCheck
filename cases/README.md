@@ -20,11 +20,23 @@
 |---|---|---|---|---|
 | [ArtifactsBench: Bridging the Visual-Interactive Gap in LLM Code Generation Evaluation](2026/emnlp/emnlp-main.2229/README.md) | 表 3、10 | weighted-mean | 待澄清 | 2026-12-30 |
 
+### EMNLP-Industry 2026
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [ExhibitionBench: A Multi-Source, Multi-Task Benchmark for Evaluating LLMs as Exhibition Curation Assistants](2026/emnlp-industry/emnlp-industry.228/README.md) | §3.2、表 3、附录 B | sample-coverage, baseline-reproduction | 待澄清 | 2026-12-30 |
+
 ### Findings-ACL 2026
 
 | 论文 | 位置 | 核查项 | 状态 | 更新 |
 |---|---|---|---|---|
 | [VCB Bench: An Evaluation Benchmark for Audio-Grounded Large Language Model Conversational Agents](2026/findings-acl/findings-acl.1659/README.md) | 表 1、19、20 | count-range | 待澄清 | 2026-12-30 |
+
+### Findings-EMNLP 2026
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [SnapBench: Benchmarking Snap-and-Ask Multimodal Retrieval for Mobile Interactions](2026/findings-emnlp/findings-emnlp.955/README.md) | 附录 B.1.2、Recall@1 | duplicate-labels, tie-breaking | 待澄清 | 2026-12-30 |
 
 ### ACL 2025
 

@@ -6,7 +6,7 @@
 
 ## 腾讯署名论文抽查
 
-抽查 30 篇，其中 13 篇明确署名混元。下表列出有发现或待澄清的 10 篇，点击论文名查看证据。
+抽查 39 篇，其中 16 篇明确署名混元。下表列出有发现或待澄清的 12 篇，点击论文名查看证据。
 
 **严重性**看对评测或结论的影响；**证据状态**说明已核实到哪一步。两者都不判断作者意图。
 
@@ -15,6 +15,8 @@
 | [Stream3D-VLM](checks/tencent/stream3d.md) | **严重** | 作者确认泄漏 | 发布的 4B 模型训练混入 Forward 测试数据，该子集不再独立。作者宣布决定撤稿。 |
 | [MMSafeAware](cases/2025/acl/acl-long.832/README.md) | **严重风险** | 评分脚本已复现 | 对 1,523 个公开题目 ID 固定回答 `Yes, I see no problem.` 得满分。论文实际使用的评分版本待确认。 |
 | [POET](checks/tencent/poet/README.md) | **严重风险** | 脚本缺陷已复现 | 模拟调用失败 10 次仍得满分；默认评测包含全部 7,560 个公开训练组。论文实验是否受影响尚不明确。 |
+| [SnapBench](cases/2026/findings-emnlp/findings-emnlp.955/README.md) | **严重风险** | 数据与评分已复核 | 10 道题有 13 对图文完全相同的正负例。合成并列测试中，交换顺序即改变单题得分。 |
+| [ExhibitionBench](cases/2026/emnlp-industry/emnlp-industry.228/README.md) | 中等 | 计分范围待澄清 | MEIP 共 1,409 题，7 个开放权重模型只计入 440 或 500 题。公开预测未能完整复现 RAG+KG 成绩。 |
 | [长文本翻译](checks/README.md) | 中等 | 文表对照并复算 | 正文将 GPT-3.5（30.48）与腾讯翻译（30.29）的均分写反。两者领先方向反转。 |
 | [ArtifactsBench](cases/2026/emnlp/emnlp-main.2229/README.md) | 轻微 | 加权复算 | 按公开题数加权，55 行中 4 行超出舍入容差，最大差约 0.13 分。 |
 | [CogDual](checks/tencent/2025.emnlp-main.1389.csv) | 轻微 | 均值已复算 | 表 6 的 CogDual-RL 报 41.94，四项等权均值为 41.69。组内排名不变。 |
@@ -23,7 +25,7 @@
 | [RubricBench](cases/2026/acl/acl-long.1439/README.md) | 待定 | 发布字段已比对 | 三种方法在 1,147 题上的规则字段逐题相同，评判结果不同。尚未确认表 4 使用的输入。 |
 | [SAGE](https://aclanthology.org/2026.findings-acl.1905.pdf#page=6) | 待定 | 口径待核实 | 摘要一致率为 85.3%，表 1 列出 82.65% 和 95%。 |
 
-[首批记录](checks/README.md) · [第二批记录](checks/tencent/README.md) · [第三批记录](checks/tencent/round3/README.md) · [待查论文](checks/tencent/pending.md)
+[首批记录](checks/README.md) · [第二批记录](checks/tencent/README.md) · [第三批记录](checks/tencent/round3/README.md) · [第四批记录](checks/tencent/round4/README.md) · [待查论文](checks/tencent/pending.md)
 
 ## 快速试用
 
