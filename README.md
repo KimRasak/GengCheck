@@ -33,11 +33,18 @@ python3 gengcheck.py metrics examples/metrics.csv
 
 | 仓库 | 适合核查 | 方法入口 |
 | --- | --- | --- |
-| [1anj/academic-integrity-skill](https://github.com/1anj/academic-integrity-skill) | 投稿前自查、发表后质疑与更正 | [SKILL.md](https://github.com/1anj/academic-integrity-skill/blob/main/SKILL.md) |
-| [NeoSpecies/AcademicIntegrityHunter](https://github.com/NeoSpecies/AcademicIntegrityHunter) | 尾数分布、小数精度、重复数值 | [SKILL.md](https://github.com/NeoSpecies/AcademicIntegrityHunter/blob/main/SKILL.md) |
-| [Rimagination/chuan-check](https://github.com/Rimagination/chuan-check) | 图表溯源、内容复用、勘误与撤稿记录 | [SKILL.md](https://github.com/Rimagination/chuan-check/blob/main/SKILL.md) |
+| [1anj/academic-integrity-skill](https://github.com/1anj/academic-integrity-skill) | 投稿前自查、发表后质疑与更正 | [Skill](https://github.com/1anj/academic-integrity-skill/blob/main/SKILL.md) |
+| [jingshouyan/academic-integrity-geng](https://github.com/jingshouyan/academic-integrity-geng) | 数据、图表、方法与引用的综合检查 | [Skill](https://github.com/jingshouyan/academic-integrity-geng/blob/main/Skill.md) |
+| [Rimagination/chuan-check](https://github.com/Rimagination/chuan-check) | 主张溯源、勘误与撤稿记录 | [Skill](https://github.com/Rimagination/chuan-check/blob/main/SKILL.md) |
+| [NeoSpecies/AcademicIntegrityHunter](https://github.com/NeoSpecies/AcademicIntegrityHunter) | 尾数、精度与重复数值 | [Skill](https://github.com/NeoSpecies/AcademicIntegrityHunter/blob/main/SKILL.md) |
+| [roclee2692/paper-forensics](https://github.com/roclee2692/paper-forensics) | 列间缩放、重复残差与跨表异常 | [Skill](https://github.com/roclee2692/paper-forensics/blob/main/SKILL.md) |
+| [adu2077/papercheck](https://github.com/adu2077/papercheck) | 图片复用、拼接与跨论文比对 | [Skill](https://github.com/adu2077/papercheck/blob/main/SKILL.md) |
+| [xuzhougeng/wisp-science](https://github.com/xuzhougeng/wisp-science) | 图像分区、候选图对验证 | [Skill](https://github.com/xuzhougeng/wisp-science/blob/main/skills/research-integrity-audit/SKILL.md) |
+| [lhdjung/scrutiny](https://github.com/lhdjung/scrutiny) | 整数数据均值与样本量的相容性 | [文档](https://github.com/lhdjung/scrutiny/blob/main/README.md) |
+| [MicheleNuijten/statcheck](https://github.com/MicheleNuijten/statcheck) | 检验统计量、自由度与显著性复算 | [文档](https://github.com/MicheleNuijten/statcheck/blob/master/README.md) |
+| [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | 训练语料与评测样本的文本重叠 | [文档](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/docs/decontamination.md) |
 
-以上为独立项目，供方法参考，不代表正式合作或已集成。
+[方法取舍与误报排除](.agents/skills/gengcheck/references/methods.md) · 以上为独立参考项目，不代表正式合作或已集成。
 
 ## 下一批 TODO
 
