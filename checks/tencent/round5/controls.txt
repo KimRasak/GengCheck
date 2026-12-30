@@ -1,0 +1,11 @@
+cl 3-run mean/SD compatible cells 50
+logic 3-run mean/SD compatible cells 39
+VisualNeedle checked rows 9
+ExplorationBench compatible rows 20
+C3 GPT-4o-2024-11-20 sum 99.61
+C3 xLAM-7b-fc-r sum 99.87
+RepoProbe Gemini 3 Pro reported 51.3 recomputed 51.49
+RepoProbe Qwen3-Max reported 27.3 recomputed 27.42
+RepoProbe Doubao-Seed-1.8 reported 43.5 recomputed 43.67
+RepoProbe GLM-4.7 reported 50.7 recomputed 50.85
+RepoProbe DeepSeek-V3.2 reported 52.9 recomputed 53.04

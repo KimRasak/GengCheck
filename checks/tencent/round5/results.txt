@@ -1,0 +1,26 @@
+GPT 5.4 incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: False 2-run sample SD: False
+Claude Opus 4.6 incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: True 2-run sample SD: False
+Gemini 3.1 Pro incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: False 2-run sample SD: False
+Hy3 preview incompatible subcolumns: [1, 3, 6, 7, 8] 3-run sample SD: False 3-run population SD: False 2-run sample SD: True
+Seed 2.0 Pro incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: False 2-run sample SD: False
+Kimi K2.5 incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: False 2-run sample SD: False
+Qwen 3.5 Plus incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: False 2-run sample SD: False
+Grok 4.20 incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: False 2-run sample SD: False
+DeepSeek V3.2 Thinking incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: False 2-run sample SD: False
+MiniMax M2.5 incompatible subcolumns: [] 3-run sample SD: True 3-run population SD: False 2-run sample SD: False
+3-run feasible by category, ddof 0 [True, False, True]
+3-run feasible by category, ddof 1 [False, False, False]
+Synthetic witness, (correct, valid) per trial: [(61, 405), (66, 405)]
+Synthetic witness, (correct, valid) per trial: [(63, 402), (59, 401), (66, 398)]
+GPT-5.4-xhigh successes at N=467: 295 minimum semantic errors: 238 joint possible for some N<=467: False
+Gemini-3-1-pro successes at N=467: None minimum semantic errors: 366 joint possible for some N<=467: False
+Seed-2.0-pro-high successes at N=467: 207 minimum semantic errors: 413 joint possible for some N<=467: False
+Hy3-Preview successes at N=467: None minimum semantic errors: 253 joint possible for some N<=467: True
+Qwen3.5-plus-thinking successes at N=467: None minimum semantic errors: 431 joint possible for some N<=467: False
+DeepSeek-R1 successes at N=467: None minimum semantic errors: 362 joint possible for some N<=467: False
+Gemini-2.5-pro successes at N=467: None minimum semantic errors: 376 joint possible for some N<=467: False
+Hy2.1 successes at N=467: None minimum semantic errors: 465 joint possible for some N<=467: False
+Seed-1.8 successes at N=467: None minimum semantic errors: 456 joint possible for some N<=467: False
+Qwen3-30b-moe successes at N=467: None minimum semantic errors: 267 joint possible for some N<=467: True
+Qwen3-32b successes at N=467: None minimum semantic errors: 333 joint possible for some N<=467: True
+PlanningBench incompatible at 467: 14 of 18; no joint denominator: 8 of 11

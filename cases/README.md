@@ -38,6 +38,14 @@
 |---|---|---|---|---|
 | [SnapBench: Benchmarking Snap-and-Ask Multimodal Retrieval for Mobile Interactions](2026/findings-emnlp/findings-emnlp.955/README.md) | 附录 B.1.2、Recall@1 | duplicate-labels, tie-breaking | 待澄清 | 2026-12-30 |
 
+### arXiv 2026
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [CL-bench Life: Can Language Models Learn from Real-Life Context?](2026/arxiv/2604.27043/README.md) | 表 2、3 | trial-count, standard-deviation | 待澄清 | 2026-12-30 |
+| [PlanningBench: Generating Scalable and Verifiable Planning Data for Evaluating and Training Large Language Models](2026/arxiv/2605.20873/README.md) | 表 2、3 | count-range, cross-table | 待澄清 | 2026-12-30 |
+| [RepoProbe: Benchmarking Architecture-Aware Repository Comprehension with Checklists](2026/arxiv/2608.04783/README.md) | 表 3 | weighted-mean, checklist | 待澄清 | 2026-12-30 |
+
 ### ACL 2025
 
 | 论文 | 位置 | 核查项 | 状态 | 更新 |
@@ -49,3 +57,9 @@
 | 论文 | 位置 | 核查项 | 状态 | 更新 |
 |---|---|---|---|---|
 | [Cowpox: Towards the Immunity of VLM-based Multi-Agent Systems](2025/icml/wu25aq/README.md) | Figure 6 | metric-consistency, curve-scaling | 待澄清 | 2026-12-29 |
+
+### arXiv 2025
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [C³-Bench: The Things Real Disturbing LLM based Agent in Multi-Tasking](2025/arxiv/2505.18746/README.md) | 表 3 | percentage-sum | 待澄清 | 2026-12-30 |
