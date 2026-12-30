@@ -1,0 +1,10 @@
+torch 2.14.0
+upstream distinct train/test/shared 103700 400 157
+MixGRPO raw lines, shared after test strip, shared after train filter 103765 158 85
+pre ranks, slots, hits, distinct test IDs 8 9600 16 16
+pre ranks, slots, hits, distinct test IDs 4 9600 15 15
+pre ranks, slots, hits, distinct test IDs 2 9600 21 21
+pre ranks, slots, hits, distinct test IDs 1 9600 12 12
+SRPO manifest 1748
+SRPO matching pairs, human subset 14 4
+SRPO matching pairs, human subset 6 2

@@ -1,0 +1,15 @@
+first_step,rank,manifest_row,style,benchmark_row,human_subset,before_save
+4,22,119,photo,563,False,True
+9,11,268,photo,309,False,True
+12,16,369,photo,113,True,True
+13,1,386,photo,198,False,True
+14,11,428,photo,228,False,True
+19,20,597,photo,86,True,True
+21,30,671,anime,759,False,False
+28,31,896,photo,336,False,False
+31,18,979,photo,382,False,False
+32,14,1007,photo,479,False,False
+34,2,1059,photo,100,True,False
+49,14,1551,photo,298,False,False
+51,13,1614,photo,575,False,False
+55,18,1747,photo,52,True,False

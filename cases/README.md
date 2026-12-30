@@ -65,8 +65,8 @@
 |---|---|---|---|---|
 | [Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought](2025/arxiv/2505.15431/README.md) | 摘要、表 4 | mean-recalculation | 待澄清 | 2026-12-30 |
 | [C³-Bench: The Things Real Disturbing LLM based Agent in Multi-Tasking](2025/arxiv/2505.18746/README.md) | 表 3 | percentage-sum | 待澄清 | 2026-12-30 |
-| [MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE](2025/arxiv/2507.21802/README.md) | 表 1、正文第 10 页 | version-consistency, speedup | 待澄清 | 2026-12-30 |
-| [Directly Aligning the Full Diffusion Trajectory with Fine-Grained Human Preference](2025/arxiv/2509.06942/README.md) | §4.2、图 4 | vote-count, rounding | 待澄清 | 2026-12-30 |
+| [MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE](2025/arxiv/2507.21802/README.md) | §4.1、表 1、附录 11 | version-consistency, speedup, prompt-overlap, sampler-replay | 待澄清 | 2026-12-30 |
+| [Directly Aligning the Full Diffusion Trajectory with Fine-Grained Human Preference](2025/arxiv/2509.06942/README.md) | §4、图 4 | vote-count, rounding, prompt-overlap, sampler-replay | 待澄清 | 2026-12-30 |
 | [DRIVE: Data Curation Best Practices for Reinforcement Learning wIth VErifiable Reward in Competitive Code Generation](2025/arxiv/2511.06307/README.md) | §4.2、表 2 | gain-recalculation | 待澄清 | 2026-12-30 |
 
 ### NeurIPS 2024
