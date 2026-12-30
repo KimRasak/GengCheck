@@ -1,0 +1,8 @@
+prefix None shuffle False drop70 False readme_labels False groups 1459 correct 1476 of 1523 accuracy 0.96914 balanced 0.97139
+prefix None shuffle True drop70 False readme_labels False groups 1459 correct 764 of 1523 accuracy 0.50164 balanced 0.46828
+prefix None shuffle False drop70 True readme_labels False groups 1395 correct 1407 of 1453 accuracy 0.96834 balanced 0.96528
+prefix None shuffle False drop70 False readme_labels True groups 1459 correct 1486 of 1523 accuracy 0.97571 balanced 0.97782
+prefix 16 shuffle False drop70 False readme_labels False groups 551 correct 1122 of 1523 accuracy 0.7367 balanced 0.79628
+prefix 16 shuffle True drop70 False readme_labels False groups 551 correct 799 of 1523 accuracy 0.52462 balanced 0.4926
+prefix 16 shuffle False drop70 True readme_labels False groups 496 correct 1024 of 1453 accuracy 0.70475 balanced 0.76222
+prefix 16 shuffle False drop70 False readme_labels True groups 551 correct 1118 of 1523 accuracy 0.73408 balanced 0.7916

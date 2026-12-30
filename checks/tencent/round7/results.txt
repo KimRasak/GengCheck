@@ -1,0 +1,7 @@
+test rows 7289 train rows 163880 full path matches 0
+normalize False pairs 43 test rows 42 distinct IDs 42 max duration gap 0.334 same-task pairs 21
+normalize True pairs 49 test rows 44 distinct IDs 44 max duration gap 0.334 same-task pairs 21
+Zero-start present, gold among zero-start options: 120 111
+closest first-tie hits 268 uniform tie expected 267.0 ties always wrong 260 out of 500
+zero then closest first-tie hits 311 uniform tie expected 308.5 ties always wrong 303 out of 500
+Shuffled labels (1000, diagnostic only) mean correct 124.618 max 155

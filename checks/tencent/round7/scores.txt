@@ -1,0 +1,19 @@
+ettest.json eca fixed A strict 123 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.426}
+ettest.json eca fixed B strict 125 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.252}
+ettest.json eca fixed C strict 136 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.38}
+ettest.json eca fixed D strict 116 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.238}
+ettest.json eca times only strict 311 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.684}
+ettest.json eca all wrong control (uses labels) strict 0 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.098}
+ettest.json rar fixed A strict 123 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.458}
+ettest.json rar fixed B strict 118 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.344}
+ettest.json rar fixed C strict 127 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.416}
+ettest.json rar fixed D strict 132 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.286}
+ettest.json rvq fixed A strict 91 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.282}
+ettest.json rvq fixed B strict 102 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.244}
+ettest.json rvq fixed C strict 101 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.282}
+ettest.json rvq fixed D strict 94 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.216}
+ettest.json rvq fixed E strict 112 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.294}
+etvid.json eca fixed A strict 123 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.394}
+etvid.json eca fixed B strict 125 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.25}
+etvid.json eca fixed C strict 136 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.4}
+etvid.json eca fixed D strict 116 upstream {'Total': 500, 'Failed': 0, 'Acc': 0.244}

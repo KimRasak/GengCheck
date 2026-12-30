@@ -6,14 +6,15 @@
 
 ## 腾讯署名论文抽查
 
-抽查 58 篇，其中 33 篇明确署名混元。下表列出有发现或待澄清的 20 篇，点击论文名查看证据。
+抽查 58 篇，其中 33 篇明确署名混元。下表列出有发现或待澄清的 21 篇，点击论文名查看证据。
 
 **严重性**看对评测或结论的影响；**证据状态**说明已核实到哪一步。两者都不判断作者意图。
 
 | 论文 | 严重性 | 证据状态 | 主要发现 |
 | --- | --- | --- | --- |
 | [Stream3D-VLM](checks/tencent/stream3d.md) | **严重** | 作者确认泄漏 | 发布的 4B 模型训练混入 Forward 测试数据，该子集不再独立。作者宣布决定撤稿。 |
-| [MMSafeAware](cases/2025/acl/acl-long.832/README.md) | **严重风险** | 评分脚本已复现 | 对 1,523 个公开题目 ID 固定回答 `Yes, I see no problem.` 得满分。论文实际使用的评分版本待确认。 |
+| [E.T. Bench](cases/2024/neurips/38ace89a980ead30c6be2b46afc1a5bd/README.md) | **严重风险** | 清单交叉、判分已复现 | 训练与测试清单共享 44 个归一化视频 ID，实际训练使用待核。另在 ECA 上，仅看时间选项答对 62.2%；故意全答错仍获 49/500。 |
+| [MMSafeAware](cases/2025/acl/acl-long.832/README.md) | **严重风险** | 评分脚本已复现 | 对 1,523 个公开题目 ID 固定回答 `Yes, I see no problem.` 得满分。另仅用题干做有监督五折验证，按模板前缀分组后准确率从 96.91% 降至 73.67%。 |
 | [POET](checks/tencent/poet/README.md) | **严重风险** | 脚本缺陷已复现 | 模拟调用失败 10 次仍得满分；默认评测包含全部 7,560 个公开训练组。论文实验是否受影响尚不明确。 |
 | [SnapBench](cases/2026/findings-emnlp/findings-emnlp.955/README.md) | **严重风险** | 数据与评分已复核 | 10 道题有 13 对图文完全相同的正负例。合成并列测试中，交换顺序即改变单题得分。 |
 | [SRPO](cases/2025/arxiv/2509.06942/README.md) | 中等 | 人评口径待澄清 | 按每题 5 人、共 2,500 票等权计，图 4 有 14/30 个优秀率无法还原为整数票数。 |
@@ -33,7 +34,7 @@
 | [RubricBench](cases/2026/acl/acl-long.1439/README.md) | 待定 | 发布字段已比对 | 三种方法在 1,147 题上的规则字段逐题相同，评判结果不同。尚未确认表 4 使用的输入。 |
 | [SAGE](https://aclanthology.org/2026.findings-acl.1905.pdf#page=6) | 待定 | 口径待核实 | 摘要一致率为 85.3%，表 1 列出 82.65% 和 95%。 |
 
-[首批记录](checks/README.md) · [第二批记录](checks/tencent/README.md) · [第三批记录](checks/tencent/round3/README.md) · [第四批记录](checks/tencent/round4/README.md) · [第五批记录](checks/tencent/round5/README.md) · [第六批记录](checks/tencent/round6/README.md) · [待查论文](checks/tencent/pending.md)
+[首批记录](checks/README.md) · [第二批记录](checks/tencent/README.md) · [第三批记录](checks/tencent/round3/README.md) · [第四批记录](checks/tencent/round4/README.md) · [第五批记录](checks/tencent/round5/README.md) · [第六批记录](checks/tencent/round6/README.md) · [第七批记录](checks/tencent/round7/README.md) · [待查论文](checks/tencent/pending.md)
 
 ## 快速试用
 

@@ -51,7 +51,7 @@
 
 | 论文 | 位置 | 核查项 | 状态 | 更新 |
 |---|---|---|---|---|
-| [Can’t See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs](2025/acl/acl-long.832/README.md) | §3.4、表 3、5 | answer-parsing, count-range | 待澄清 | 2026-12-30 |
+| [Can’t See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs](2025/acl/acl-long.832/README.md) | §3.4、表 3、5 | answer-parsing, count-range, text-only | 待澄清 | 2026-12-30 |
 
 ### ICML 2025
 
@@ -68,3 +68,9 @@
 | [MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE](2025/arxiv/2507.21802/README.md) | 表 1、正文第 10 页 | version-consistency, speedup | 待澄清 | 2026-12-30 |
 | [Directly Aligning the Full Diffusion Trajectory with Fine-Grained Human Preference](2025/arxiv/2509.06942/README.md) | §4.2、图 4 | vote-count, rounding | 待澄清 | 2026-12-30 |
 | [DRIVE: Data Curation Best Practices for Reinforcement Learning wIth VErifiable Reward in Competitive Code Generation](2025/arxiv/2511.06307/README.md) | §4.2、表 2 | gain-recalculation | 待澄清 | 2026-12-30 |
+
+### NeurIPS 2024
+
+| 论文 | 位置 | 核查项 | 状态 | 更新 |
+|---|---|---|---|---|
+| [E.T. Bench: Towards Open-Ended Event-Level Video-Language Understanding](2024/neurips/38ace89a980ead30c6be2b46afc1a5bd/README.md) | 表 3、附录 A.2、C.2、D.1 | source-overlap, option-only, answer-parsing | 待澄清 | 2026-12-30 |
