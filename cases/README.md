@@ -44,6 +44,7 @@
 |---|---|---|---|---|
 | [CL-bench Life: Can Language Models Learn from Real-Life Context?](2026/arxiv/2604.27043/README.md) | 表 2、3 | trial-count, standard-deviation | 待澄清 | 2026-12-30 |
 | [PlanningBench: Generating Scalable and Verifiable Planning Data for Evaluating and Training Large Language Models](2026/arxiv/2605.20873/README.md) | 表 2、3 | count-range, cross-table | 待澄清 | 2026-12-30 |
+| [HunyuanOCR-1.5: Making Lightweight OCR VLMs Faster and Better](2026/arxiv/2607.04884/README.md) | §7.1、公式 12、表 3 | throughput, speedup | 已解释 | 2026-12-30 |
 | [RepoProbe: Benchmarking Architecture-Aware Repository Comprehension with Checklists](2026/arxiv/2608.04783/README.md) | 表 3 | weighted-mean, checklist | 待澄清 | 2026-12-30 |
 
 ### ACL 2025
@@ -62,4 +63,8 @@
 
 | 论文 | 位置 | 核查项 | 状态 | 更新 |
 |---|---|---|---|---|
+| [Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought](2025/arxiv/2505.15431/README.md) | 摘要、表 4 | mean-recalculation | 待澄清 | 2026-12-30 |
 | [C³-Bench: The Things Real Disturbing LLM based Agent in Multi-Tasking](2025/arxiv/2505.18746/README.md) | 表 3 | percentage-sum | 待澄清 | 2026-12-30 |
+| [MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE](2025/arxiv/2507.21802/README.md) | 表 1、正文第 10 页 | version-consistency, speedup | 待澄清 | 2026-12-30 |
+| [Directly Aligning the Full Diffusion Trajectory with Fine-Grained Human Preference](2025/arxiv/2509.06942/README.md) | §4.2、图 4 | vote-count, rounding | 待澄清 | 2026-12-30 |
+| [DRIVE: Data Curation Best Practices for Reinforcement Learning wIth VErifiable Reward in Competitive Code Generation](2025/arxiv/2511.06307/README.md) | §4.2、表 2 | gain-recalculation | 待澄清 | 2026-12-30 |

@@ -1,0 +1,6 @@
+model,LC08-11,LCv5,LCv6,LeetCode,Codeforces
+OpenReasoning-Nemotron-32B (32k),0.623,0.618,0.600,0.609,0.132
+SFT model (32k),0.602,0.594,0.549,0.578,0.115
+RL Stage 1 model (24k),0.625,0.627,0.634,0.603,0.112
+RL model (32k),0.699,0.697,0.703,0.653,0.182
+Relative Improvement (RL vs SFT),+16.1%,+17.3%,+28.1%,+13.0%,+58.3%

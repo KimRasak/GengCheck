@@ -1,0 +1,65 @@
+SRPO assumed votes 2500 incompatible of 60 34 lower/upper Counter({1: 20, 0: 14})
+SRPO assumed votes 1500 incompatible of 60 6 lower/upper Counter({1: 6})
+SRPO assumed votes 3000 incompatible of 60 5 lower/upper Counter({1: 5})
+ Excellent alignment ReFL 72.73
+ Excellent alignment Di-Align 71.53
+ Excellent detail FLUX 13.53
+ Excellent detail GRPO 8.67
+ Excellent detail SRPO 39.47
+ Excellent aesthetics DRaFT 9.73
+ Excellent aesthetics GRPO 8.47
+ Excellent aesthetics Di-Align 8.67
+ Excellent aesthetics SRPO 40.47
+ Excellent overall FLUX 5.33
+ Excellent overall ReFL 3.13
+ Excellent overall DRaFT 4.73
+ Excellent overall GRPO 3.67
+ Excellent overall Di-Align 3.93
+ Excellent only 500 compatible 11
+ Excellent only 1000 compatible 16
+ Excellent only 1500 compatible 30
+ Excellent only 2000 compatible 16
+ Excellent only 2500 compatible 16
+ OCR dots.ocr [52] End-to-end Auto-regressive 0.136 expected 0.13978
+ OCR DeepSeek-OCR 2 [78] End-to-end Auto-regressive 0.179 expected 0.18315
+ OCR Unlimited-OCR [77] End-to-end Auto-regressive 0.255 expected 0.2733
+ OCR PaddleOCR-VL-1.6 [76] Two-stage Cascade 0.562 expected 0.57339
+ OCR GLM-OCR [75] Two-stage Cascade 0.604 expected 0.60643
+ OCR HunyuanOCR-1.5 End-to-end DFlash 0.706 expected 0.71023
+OCR Table 3 incompatible 6 of 7
+OCR Table 4 incompatible 0 of 20
+OCR Table 5 incompatible 0 of 12
+vLLM speedups: latency 2.1534090909090913 page rate 2.139393939393939
+TurboS GPT4.5 reported 75.0 equal weight 74.3739 compatible False
+TurboS Claude3.7 reported 69.4 equal weight 67.3435 compatible False
+TurboS DeepSeekV3-0324 reported 80.2 equal weight 80.8739 compatible False
+TurboS DeepSeekV3 reported 71.8 equal weight 71.6043 compatible False
+TurboS Qwen2.5-max reported 71.6 equal weight 71.1957 compatible False
+TurboS Doubao1.5 reported 70.7 equal weight 70.6696 compatible True
+TurboS TurboS reported 77.9 equal weight 78.687 compatible False
+DRIVE LC08-11 delta vs Nemotron 0.076 vs SFT 0.097 relative % vs SFT 16.1 table +16.1%
+DRIVE LCv5 delta vs Nemotron 0.079 vs SFT 0.103 relative % vs SFT 17.3 table +17.3%
+DRIVE LCv6 delta vs Nemotron 0.103 vs SFT 0.154 relative % vs SFT 28.1 table +28.1%
+DRIVE LeetCode delta vs Nemotron 0.044 vs SFT 0.075 relative % vs SFT 13.0 table +13.0%
+DRIVE Codeforces delta vs Nemotron 0.05 vs SFT 0.067 relative % vs SFT 58.3 table +58.3%
+MixGRPO reduction %, table / text / fastest [48.73525494019583, 48.21583059831642, 71.41003282020296]
+FlashVDM decoding and generation 45.478615071283095 33.47742555235351
+HY-MT1.5 weighted 32.5% / 67.5% max error 0.004250000000000309
+HY-MT2 max weighted error 0.004436274509806992
+SAGE-GRPO max unweighted sum error 1/10000
+SAGE-GRPO possible win rates at N=928 9 of 9
+HiLS prefill 8 0.617 0.62 True
+HiLS prefill 16 1.0494 1.1 True
+HiLS prefill 32 1.8831 1.9 True
+HiLS prefill 64 3.3375 3.3 True
+HiLS prefill 128 5.821 5.8 True
+HiLS prefill 256 9.3268 9.3 True
+HiLS prefill 512 13.474 13.5 True
+HiLS decode 8 0.7313 0.73 True
+HiLS decode 16 1.0879 1.1 True
+HiLS decode 32 1.715 1.7 True
+HiLS decode 64 2.9436 2.9 True
+HiLS decode 128 5.1609 5.2 True
+HiLS decode 256 9.2548 9.3 True
+HiLS decode 512 15.7038 15.7 True
+OCR public wall time: pages/s AR, DFlash, and speedup 0.32956518657642014 0.7064185339916446 2.1434865172806683

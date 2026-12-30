@@ -1,0 +1,40 @@
+table,row,seconds_per_page,pages_per_second
+3,dots.ocr [52] End-to-end Auto-regressive,7.154,0.136
+3,DeepSeek-OCR 2 [78] End-to-end Auto-regressive,5.460,0.179
+3,Unlimited-OCR [77] End-to-end Auto-regressive,3.659,0.255
+3,HunyuanOCR-1.5 End-to-end Auto-regressive,3.032,0.330
+3,PaddleOCR-VL-1.6 [76] Two-stage Cascade,1.744,0.562
+3,GLM-OCR [75] Two-stage Cascade,1.649,0.604
+3,HunyuanOCR-1.5 End-to-end DFlash,1.408,0.706
+4,"[0, 256] AR",7.298,0.137
+4,"[0, 256] DFlash",1.602,0.624
+4,"(256, 512] AR",11.014,0.091
+4,"(256, 512] DFlash",2.069,0.483
+4,"Transformers (512, 1024] AR",19.932,0.050
+4,"Transformers (512, 1024] DFlash",3.448,0.290
+4,"(1024, 2048] AR",34.905,0.029
+4,"(1024, 2048] DFlash",5.294,0.189
+4,"(2048, +∞) AR",93.756,0.011
+4,"(2048, +∞) DFlash",14.054,0.071
+4,"[0, 256] AR",0.950,1.052
+4,"[0, 256] DFlash",0.723,1.383
+4,"(256, 512] AR",1.156,0.865
+4,"(256, 512] DFlash",0.746,1.340
+4,"vLLM (512, 1024] AR",1.926,0.519
+4,"vLLM (512, 1024] DFlash",1.086,0.921
+4,"(1024, 2048] AR",3.071,0.326
+4,"(1024, 2048] DFlash",1.435,0.697
+4,"(2048, +∞) AR",6.660,0.150
+4,"(2048, +∞) DFlash",2.901,0.345
+5,Text AR,36.357,0.028
+5,Text DFlash,6.455,0.155
+5,Transformers Formula AR,36.753,0.027
+5,Transformers Formula DFlash,5.987,0.167
+5,Table AR,32.253,0.031
+5,Table DFlash,4.129,0.242
+5,Text AR,3.034,0.330
+5,Text DFlash,1.675,0.597
+5,vLLM Formula AR,2.626,0.381
+5,vLLM Formula DFlash,1.277,0.783
+5,Table AR,2.881,0.347
+5,Table DFlash,1.207,0.829

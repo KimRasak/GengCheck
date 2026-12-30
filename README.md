@@ -6,7 +6,7 @@
 
 ## 腾讯署名论文抽查
 
-抽查 48 篇，其中 25 篇明确署名混元。下表列出有发现或待澄清的 16 篇，点击论文名查看证据。
+抽查 58 篇，其中 33 篇明确署名混元。下表列出有发现或待澄清的 20 篇，点击论文名查看证据。
 
 **严重性**看对评测或结论的影响；**证据状态**说明已核实到哪一步。两者都不判断作者意图。
 
@@ -16,6 +16,7 @@
 | [MMSafeAware](cases/2025/acl/acl-long.832/README.md) | **严重风险** | 评分脚本已复现 | 对 1,523 个公开题目 ID 固定回答 `Yes, I see no problem.` 得满分。论文实际使用的评分版本待确认。 |
 | [POET](checks/tencent/poet/README.md) | **严重风险** | 脚本缺陷已复现 | 模拟调用失败 10 次仍得满分；默认评测包含全部 7,560 个公开训练组。论文实验是否受影响尚不明确。 |
 | [SnapBench](cases/2026/findings-emnlp/findings-emnlp.955/README.md) | **严重风险** | 数据与评分已复核 | 10 道题有 13 对图文完全相同的正负例。合成并列测试中，交换顺序即改变单题得分。 |
+| [SRPO](cases/2025/arxiv/2509.06942/README.md) | 中等 | 人评口径待澄清 | 按每题 5 人、共 2,500 票等权计，图 4 有 14/30 个优秀率无法还原为整数票数。 |
 | [PlanningBench](cases/2026/arxiv/2605.20873/README.md) | 中等 | 跨表口径待澄清 | 若同批单轮等权，GPT-5.4-xhigh 最多失败 172 题，但错误分布至少需要 238 例。 |
 | [CL-bench Life](cases/2026/arxiv/2604.27043/README.md) | 中等 | 轮次与分母待澄清 | Hy3 有 5 项与三轮完整计分不相容；三轮存在缺评也能解释。 |
 | [ExhibitionBench](cases/2026/emnlp-industry/emnlp-industry.228/README.md) | 中等 | 计分范围待澄清 | MEIP 共 1,409 题，7 个开放权重模型只计入 440 或 500 题。公开预测未能完整复现 RAG+KG 成绩。 |
@@ -26,10 +27,13 @@
 | [VCB Bench](cases/2026/findings-acl/findings-acl.1659/README.md) | 轻微 | 分母待核实 | 表 19 两项总分与 663 题单次计数不符，差异均不足 0.01 个百分点。 |
 | [RepoProbe](cases/2026/arxiv/2608.04783/README.md) | 轻微 | 加权复算 | 20 行中 5 行总分与 9:1 加权结果相差超过 0.10 个百分点。 |
 | [C³-Bench](cases/2025/arxiv/2505.18746/README.md) | 轻微 | 分类口径待核 | 两行错误占比合计 99.61%、99.87%，需确认是否列全分类。 |
+| [DRIVE](cases/2025/arxiv/2511.06307/README.md) | 轻微 | 文表对照 | 正文称 LiveCode V6 相对提升 17.3%，表 2 复算为 28.1%；17.3% 对应 V5。 |
+| [Hunyuan-TurboS](cases/2025/arxiv/2505.15431/README.md) | 轻微 | 汇总权重待核 | 23 项按百分制等权复算，7 列中 6 列超差。TurboS 报 77.9，复算 78.69，排名不变。 |
+| [MixGRPO](cases/2025/arxiv/2507.21802/README.md) | 轻微 | 跨版本比对 | v7 表 1 每轮耗时 149.326 秒，正文为 150.839 秒，与 v1 表格相同。 |
 | [RubricBench](cases/2026/acl/acl-long.1439/README.md) | 待定 | 发布字段已比对 | 三种方法在 1,147 题上的规则字段逐题相同，评判结果不同。尚未确认表 4 使用的输入。 |
 | [SAGE](https://aclanthology.org/2026.findings-acl.1905.pdf#page=6) | 待定 | 口径待核实 | 摘要一致率为 85.3%，表 1 列出 82.65% 和 95%。 |
 
-[首批记录](checks/README.md) · [第二批记录](checks/tencent/README.md) · [第三批记录](checks/tencent/round3/README.md) · [第四批记录](checks/tencent/round4/README.md) · [第五批记录](checks/tencent/round5/README.md) · [待查论文](checks/tencent/pending.md)
+[首批记录](checks/README.md) · [第二批记录](checks/tencent/README.md) · [第三批记录](checks/tencent/round3/README.md) · [第四批记录](checks/tencent/round4/README.md) · [第五批记录](checks/tencent/round5/README.md) · [第六批记录](checks/tencent/round6/README.md) · [待查论文](checks/tencent/pending.md)
 
 ## 快速试用
 

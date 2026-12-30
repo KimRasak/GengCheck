@@ -1,0 +1,4 @@
+sr1 30 bars match
+sr2 30 bars match
+SRPO 30 bars match
+HiLS 28 bar coordinates match
